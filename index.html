@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Grease Pencil Sticker</title>
+<!-- Replace each <svg><use href="#art"/></svg> placeholder with your own <img src="https://assets.superhivemarket.com/cache/....gif"> -->
+<style>
+:root{--bg:#120d24;--card:#1e1740;--tx:#fff;--mut:#cdc3f5;--ink:#000;--dot:rgba(255,255,255,.08);--mag:#ff2e93;--cy:#19e3ff;--yl:#ffe600;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#fff3d1;--card:#fff;--tx:#111;--mut:#4a4560;--dot:rgba(0,0,0,.09)}}
+:root[data-theme="light"]{--bg:#fff3d1;--card:#fff;--tx:#111;--mut:#4a4560;--dot:rgba(0,0,0,.09)}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg) radial-gradient(var(--dot) 1.3px,transparent 1.6px) 0 0/14px 14px;color:var(--tx);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:hidden}
+.wrap{max-width:920px;margin:0 auto;padding:40px 20px 70px}
+.disp{font-family:Impact,"Arial Black","Haettenschweiler",sans-serif;text-transform:uppercase;letter-spacing:.5px;font-weight:900}
+.kick{display:inline-block;background:var(--yl);color:#000;border:3px solid #000;padding:3px 12px;font-weight:800;font-size:13px;letter-spacing:1.5px;transform:rotate(-2deg);box-shadow:4px 4px 0 var(--mag)}
+h1{margin:22px 0 4px;font-size:clamp(46px,11vw,98px);line-height:.95;font-style:italic;transform:rotate(-2deg);text-shadow:5px 0 var(--mag),-5px 0 var(--cy)}
+@media (prefers-reduced-motion:no-preference){h1{animation:gl 3.2s infinite steps(1)}
+@keyframes gl{0%,86%,100%{text-shadow:5px 0 var(--mag),-5px 0 var(--cy)}88%{text-shadow:-9px 2px var(--mag),9px -2px var(--cy)}92%{text-shadow:8px -3px var(--mag),-8px 3px var(--cy)}}}
+.tag{margin:14px 0 18px;max-width:58ch;font-size:19px;color:var(--mut)}.tag b{color:var(--tx)}
+.ver{display:inline-flex;gap:8px;background:var(--cy);color:#000;border:3px solid #000;padding:3px 14px;font-weight:900;letter-spacing:1px;transform:rotate(1.5deg);box-shadow:4px 4px 0 #000}
+h2{font-size:clamp(34px,7vw,54px);margin:64px 0 10px;font-style:italic;transform:rotate(-1.2deg);text-shadow:3px 0 var(--mag),-3px 0 var(--cy);line-height:1}
+.panel{position:relative;background:var(--card);border:4px solid var(--ink);box-shadow:9px 9px 0 var(--mag);padding:22px;margin:34px 0;transform:rotate(var(--r,-1deg))}
+.panel:nth-of-type(even){--r:1deg;box-shadow:-9px 9px 0 var(--cy)}
+.feat{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}
+.feat.rev .art{order:2}@media (max-width:700px){.feat{grid-template-columns:1fr}.feat.rev .art{order:0}}
+.art{position:relative;border:4px solid #000;overflow:hidden;background:#2a1f5c}
+.art svg{display:block;width:100%;height:auto;filter:drop-shadow(3px 0 var(--mag)) drop-shadow(-3px 0 var(--cy))}
+.art:after{content:"";position:absolute;inset:0;background:radial-gradient(#000 1.4px,transparent 1.8px) 0 0/9px 9px;opacity:.22;pointer-events:none}
+.cap{position:absolute;top:-16px;left:14px;z-index:2;background:var(--yl);color:#000;border:3px solid #000;padding:2px 10px;font-weight:900;font-size:12px;letter-spacing:1.4px;transform:rotate(-3deg)}
+h3{margin:0 0 6px;font-size:26px;font-style:italic}
+.feat p{margin:0;color:var(--mut)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:26px}@media (max-width:760px){.grid{grid-template-columns:1fr 1fr}}@media (max-width:480px){.grid{grid-template-columns:1fr}}
+.card{background:var(--card);border:4px solid #000;padding:16px;box-shadow:6px 6px 0 var(--c,var(--mag));transform:rotate(var(--r,0deg))}
+.card:nth-child(3n+2){--c:var(--cy);--r:1deg}.card:nth-child(3n){--c:var(--yl);--r:-1deg}.card:nth-child(3n+1){--r:-.6deg}
+.card h4{margin:0 0 4px;font-size:21px}.card p{margin:0;color:var(--mut);font-size:14px}
+.steps{display:grid;gap:22px;margin-top:26px}
+.steps div{display:flex;gap:18px;align-items:center;background:var(--card);border:4px solid #000;box-shadow:7px 7px 0 var(--cy);padding:14px 18px}
+.steps div:nth-child(even){box-shadow:7px 7px 0 var(--mag);margin-left:18px}
+.n{flex:none;width:64px;height:64px;display:grid;place-items:center;background:var(--yl);color:#000;font-size:34px;clip-path:polygon(50% 0,61% 20%,82% 10%,80% 33%,100% 40%,84% 57%,96% 78%,73% 77%,66% 100%,50% 84%,34% 100%,27% 77%,4% 78%,16% 57%,0 40%,20% 33%,18% 10%,39% 20%)}
+.steps b{display:block;font-size:19px}.steps span{color:var(--mut);font-size:14px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:50px;text-align:center}
+.stats div{background:var(--card);border:4px solid #000;padding:14px 6px;box-shadow:6px 6px 0 var(--yl);transform:rotate(var(--r,0))}
+.stats div:nth-child(1){--r:-2deg}.stats div:nth-child(3){--r:2deg}
+.stats b{display:block;font-size:clamp(34px,8vw,58px);line-height:1;text-shadow:3px 0 var(--mag),-3px 0 var(--cy)}.stats small{font-weight:900;letter-spacing:1.4px;color:var(--mut);font-size:11px}
+.say{display:grid;gap:26px;margin-top:26px}
+.say p{position:relative;margin:0;background:#fff;color:#000;border:4px solid #000;border-radius:26px;padding:14px 20px;font-weight:600;max-width:640px;box-shadow:6px 6px 0 var(--mag)}
+.say p:nth-child(even){justify-self:end;box-shadow:-6px 6px 0 var(--cy)}
+.say p:after{content:"";position:absolute;bottom:-20px;left:34px;width:26px;height:22px;background:#fff;border-right:4px solid #000;clip-path:polygon(0 0,100% 0,100% 100%)}
+.say p:nth-child(even):after{left:auto;right:34px;transform:scaleX(-1)}
+.say b{font-family:Impact,"Arial Black",sans-serif;text-transform:uppercase;letter-spacing:.5px;color:#d4147a}
+.log{margin-top:26px;background:var(--card);border:4px solid #000;box-shadow:9px 9px 0 var(--mag);padding:22px 24px 14px;position:relative}
+.log ul{margin:6px 0 0;padding-left:18px;color:var(--mut)}.log li{margin:6px 0}.log li b{color:var(--tx)}
+
+.tick{overflow:hidden;white-space:nowrap;background:var(--yl);color:#000;border-top:4px solid #000;border-bottom:4px solid #000;margin:0 -20px 36px;font-family:Impact,"Arial Black",sans-serif;letter-spacing:2px;font-size:18px;padding:6px 0}
+.tick span{display:inline-block;padding-left:100%}
+.rv{opacity:0;translate:0 44px;transition:opacity .55s ease,translate .55s cubic-bezier(.2,.9,.3,1.2)}
+.rv.in{opacity:1;translate:0 0}
+.card,.steps div,.stats div,.say p{transition:translate .15s,box-shadow .15s}
+.card:hover,.steps div:hover,.stats div:hover{translate:-4px -4px;box-shadow:10px 10px 0 var(--yl)}
+h2:hover{animation:gl 0.5s steps(1) 2}
+.kick{animation:pulse 2.4s ease-in-out infinite}
+@keyframes tk{to{transform:translateX(-100%)}}
+@keyframes pulse{50%{box-shadow:4px 4px 0 var(--cy);transform:rotate(-2deg) scale(1.04)}}
+@media (prefers-reduced-motion:no-preference){.tick span{animation:tk 22s linear infinite}}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;translate:none}.kick{animation:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="art" viewBox="0 0 640 360">
+<rect width="640" height="360" fill="#2a1f5c"/>
+<g fill="none" stroke="#8d7bff" stroke-width="2">
+<circle cx="320" cy="185" r="125"/><ellipse cx="320" cy="185" rx="125" ry="38"/><ellipse cx="320" cy="185" rx="125" ry="82"/>
+<ellipse cx="320" cy="185" rx="38" ry="125"/><ellipse cx="320" cy="185" rx="82" ry="125"/><path d="M320 60v250"/></g>
+<path d="M232 150c30-40 62 36 96 0s64-52 92-8" fill="none" stroke="#ffe600" stroke-width="8" stroke-linecap="round"/>
+<g fill="#ffe600"><circle cx="232" cy="150" r="7"/><circle cx="328" cy="150" r="7"/><circle cx="420" cy="142" r="7"/></g>
+</symbol>
+</svg>
+
+<div class="wrap">
+  <div class="tick"><span>STICK TO OBJECT ★ AUTO BIND ★ FOLLOWS DEFORMATION ★ UNSTICK ★ STICK TO OBJECT ★ AUTO BIND ★ FOLLOWS DEFORMATION ★ UNSTICK ★</span></div>
+  <span class="kick disp">BLENDER ADD-ON · GREASE PENCIL</span>
+  <h1 class="disp">Grease Pencil Sticker</h1>
+  <p class="tag"><b>PIN YOUR 2D DRAWINGS TO 3D MESHES THAT MOVE.</b> Draw on a character and the strokes stay stuck through every bend, twist and deformation.</p>
+  <span class="ver disp">VERSION 0.12 · LATEST</span>
+
+  <div class="panel feat">
+    <span class="cap">ONE-CLICK SETUP</span>
+    <div class="art"><svg viewBox="0 0 640 360"><use href="#art"/></svg></div>
+    <div><h3 class="disp">Stick to Object</h3>
+    <p>Pick your Grease Pencil, the mesh and its UV map, then press one button. Every point is bound to the surface, the node group is built, the modifier is added and Stroke Placement is set to Surface. Ready to draw.</p></div>
+  </div>
+  <div class="panel feat rev">
+    <span class="cap">AUTOMATIC</span>
+    <div class="art"><svg viewBox="0 0 640 360"><use href="#art"/></svg></div>
+    <div><h3 class="disp">New Strokes Stick Themselves</h3>
+    <p>Keep drawing and every new or edited stroke is bound for you. Only new or moved points are processed, so it stays quick. Need a manual refresh? Update Bind has you covered.</p></div>
+  </div>
+  <div class="panel feat">
+    <span class="cap">NON-DESTRUCTIVE</span>
+    <div class="art"><svg viewBox="0 0 640 360"><use href="#art"/></svg></div>
+    <div><h3 class="disp">Bake It When You’re Done</h3>
+    <p>The result is a normal Geometry Nodes modifier you can inspect and tweak. Happy with a frame? Unstick from Object applies it to the active keyframe.</p></div>
+  </div>
+
+  <h2 class="disp">Highlights</h2>
+  <div class="grid">
+    <div class="card"><h4 class="disp">Follows Deformation</h4><p>Strokes ride on the evaluated mesh, so armatures, shape keys and other deformers carry them along.</p></div>
+    <div class="card"><h4 class="disp">UV-Based Binding</h4><p>Each point stores its position on the mesh UV, so the attachment survives animation.</p></div>
+    <div class="card"><h4 class="disp">Surface Offset</h4><p>Distance and Factor inputs lift strokes just off the surface to avoid z-fighting.</p></div>
+    <div class="card"><h4 class="disp">Smart Re-Binding</h4><p>Untouched points are skipped. Only what you drew or moved is processed.</p></div>
+    <div class="card"><h4 class="disp">Draw On Surface</h4><p>Sets Stroke Placement to Surface with a small offset, so strokes land on the mesh as you draw.</p></div>
+    <div class="card"><h4 class="disp">All Layers, All Frames</h4><p>Binds every layer and keyframe in one go, then keeps new drawings bound.</p></div>
+  </div>
+
+  <h2 class="disp">Four Steps</h2>
+  <div class="steps">
+    <div><span class="n disp">1</span><p style="margin:0"><b class="disp">Open the panel</b><span>3D Viewport sidebar (N), GP Sticker tab.</span></p></div>
+    <div><span class="n disp">2</span><p style="margin:0"><b class="disp">Pick your objects</b><span>Choose the Grease Pencil object, the mesh and its UV map.</span></p></div>
+    <div><span class="n disp">3</span><p style="margin:0"><b class="disp">Press Stick to Object</b><span>Binds the strokes and adds the modifier.</span></p></div>
+    <div><span class="n disp">4</span><p style="margin:0"><b class="disp">Draw and animate</b><span>New strokes are bound automatically.</span></p></div>
+  </div>
+
+  <div class="stats">
+    <div><b class="disp">5.2+</b><small>BLENDER</small></div>
+    <div><b class="disp">UV</b><small>MESH REQUIREMENT</small></div>
+    <div><b class="disp">GN</b><small>GEOMETRY NODES</small></div>
+  </div>
+
+  <h2 class="disp">Perfect For</h2>
+  <div class="say">
+    <p><b>Animators</b> adding hand-drawn details to 3D characters</p>
+    <p><b>Illustrators</b> placing tattoos, scars, makeup and stitches that follow the skin</p>
+    <p><b>2.5D artists</b> mixing drawn linework with animated 3D models</p>
+  </div>
+
+  <h2 class="disp">What’s New</h2>
+  <div class="log"><span class="cap">ISSUE 0.12</span>
+    <ul>
+      <li><b>Stroke Placement</b> set to Surface when you press Stick to Object</li>
+      <li>Distance and Factor inputs on the Grease Pencil Sticker modifier</li>
+      <li>Unstick from Object applies the modifier to the active keyframe</li>
+      <li>Automatic binding of new and edited strokes</li>
+    </ul>
+  </div>
+</div>
+<script>
+(function(){
+  var els=document.querySelectorAll(".panel,.card,.steps div,.stats div,.say p,.log");
+  if(!("IntersectionObserver" in window)||matchMedia("(prefers-reduced-motion:reduce)").matches)return;
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.15});
+  els.forEach(function(el,i){el.classList.add("rv");el.style.transitionDelay=(i%3)*80+"ms";io.observe(el)});
+})();
+</script>
+</body>
+</html>
